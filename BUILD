@@ -18,7 +18,7 @@ checkstyle_test(
         "deployment.bzl",
         "MODULE.bazel",
         "WORKSPACE",
-        ".factory/automation.yml",
+        ".github/workflows/*",
     ]),
     exclude = [
         ".bazel-remote-cache.rc",
@@ -55,6 +55,5 @@ filegroup(
     data = [
         "@typedb_dependencies//tool/ide:rust_sync",
         "@typedb_dependencies//tool/release/notes:create",
-        "@typedb_dependencies//tool/sync:dependencies",
     ],
 )
